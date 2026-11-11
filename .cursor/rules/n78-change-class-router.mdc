@@ -26,3 +26,5 @@ Implementation table and algorithm: `N78-Ops/tools/lib/N78ChangeClassRouter.ps1`
 ## Handoff
 
 List **`Router — MUST load explicitly:`** with deduped rule files. List **`Router — unmatched paths:`** for any production path with zero classes.
+
+**Cursor agent routine development:** also load `family-n78-exception-only-dev-qa.mdc` (alwaysApply; exception-only chat vs formal release gates — see `reference/NIVO78_AGENT_COMPLETION_PROTOCOL.txt` appendix).

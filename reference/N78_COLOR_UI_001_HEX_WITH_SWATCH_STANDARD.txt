@@ -1,0 +1,50 @@
+N78-COLOR-UI-001 — Hexadecimal Color Must Include a Color Sample
+================================================================
+
+Standard ID: N78-COLOR-UI-001
+Product: N78-Color
+Authority: N78-Color product standards (this file). Family APP standards do not
+  duplicate this rule.
+
+Purpose
+-------
+Operators must always see a visible color sample next to any displayed hexadecimal
+color code so meaning is never communicated by hex digits alone.
+
+Requirements (normative)
+------------------------
+1. Never display a hexadecimal color code by itself in operator-visible UI.
+2. Display a clearly visible swatch immediately beside or adjacent to the hex code
+   in the same visual row or grouping ( inspectors, lists, readouts, dialogs ).
+3. The swatch MUST represent the same color as the hex (RGB channels). When ARGB
+   sources exist, preserve alpha in the swatch (Compose Color alpha channel).
+4. When the hex value changes, the swatch MUST update in the same composition pass.
+5. Applies across N78-Color production UI: editors, palettes, lists, dialogs,
+   inspectors, previews, and status/readout lines that include hex codes.
+6. Automated enforcement: source guardrail tests under shared unit tests plus
+   `tools/verify/verify-n78-color-ui-001.ps1` (invokes the guardrail suite).
+
+Scope limit (explicit)
+----------------------
+Plain-text, JSON, or other **offline export files** written to disk for interchange are not
+“operator-visible UI” under this rule; the app must still meet the pairing requirement **where the app
+renders** export previews or copy-to-clipboard confirmation that includes hex codes.
+8-digit **#AARRGGBB** strings: use `Hex8WithSwatchRow` or an equivalent alpha-preserving swatch when
+the app displays ARGB text.
+
+Implementation notes (non-normative)
+------------------------------------
+- Prefer shared composables under `com.nivo78.color.ui` with stable
+  `Modifier.testTag("…-hex-swatch")` on the swatch and optional
+  `…-hex-label` on the combined row for UI tests.
+- String summaries in logic layers MUST NOT embed raw `#RRGGBB` tokens if those
+  strings are shown verbatim in UI; compose hex + swatch in the presentation layer.
+
+Rule ID registry
+----------------
+Registered as **N78-COLOR-UI-001** in `reference/NIVO78_STANDARD_RULE_IDS.txt`
+(project mirror). Cursor projection: `.cursor/rules/n78-color-ui-001-hex-with-swatch.mdc`.
+
+Revision
+--------
+2026-11-06 — Initial publication.

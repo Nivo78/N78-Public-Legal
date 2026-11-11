@@ -2,7 +2,7 @@ NIVO78 NEW PRODUCT CHECKLIST — v1.39
 =======================================
 1. Install family `.cursor/rules` and reference/ standards on day one.
 2. Keep `nivo78-core.mdc` always applied; do not restore the deprecated monolith.
-3. Confirm focused 01–19 projections have valid globs for the product surfaces.
+3. Confirm focused 01–19 projections have valid globs for the product surfaces (APP-UI-A11Y-FLOOR and APP-UI-EXPLAIN-JARGON attach via 13-accessibility-i18n-performance.mdc).
 4. Identify applicable rule IDs before implementation and use their primary projection.
 5. Verify display resolution awareness on high-res displays (HiDPI / 4K / Retina) and full UI scalability across display zoom / DPI scaling (100% to 300%+) with zero text truncation or clipping.
 5a. Desktop-dense apps: implement APP-UI-UNIFORM-SURFACE-VIEWPORT — port AppUiScaling + CompactMainViewportHost from N78-Estimate (see reference/NIVO78_UNIFORM_UI_SURFACE_AND_VIEWPORT.md); scroll home flush top-left; no primary AutoScroll host.

@@ -1,0 +1,29 @@
+---
+description: N78-DOC-LAYOUT-001 — customer-facing business document header layout and family consistency (quotes, invoices, receipts)
+globs:
+  - "**/*.{kt,kts,cs,vb,fs,sql}"
+  - "**/*.{html,css}"
+  - "**/*.{xml,xaml}"
+---
+
+**Rank:** Family business-document layout (**N78-DOC-LAYOUT-001**).
+
+# N78-DOC-LAYOUT-001 — Business Document Identity and Layout
+
+**Canonical text:** `reference/NIVO78_BUSINESS_DOCUMENT_LAYOUT_STANDARD.txt`  
+**Registry:** `reference/NIVO78_STANDARD_RULE_IDS.txt` — **N78-DOC-LAYOUT-001** [QA]
+
+## Applies when
+
+Work touches **customer-facing** quotes, estimates, invoices, receipts, or equivalent printable/PDF/export layouts.
+
+## MUST
+
+- Use the default header zones: logo **top-left**; business name and contact **top-right**; customer or recipient **below the header, left**; document number, dates, and status **below the header, right** (unless a registered alternate template explicitly documents a deviation).
+- Keep typography, spacing, and hierarchy consistent with other Nivo78 business documents; adapt content per document type without abandoning family recognition.
+- Preserve readable hierarchy and whitespace; avoid decorative clutter; ensure business and customer blocks do not overlap at supported page sizes and scaling.
+- Add or extend **automated document-rendering tests** when the product ships these artifacts (layout snapshot, golden PDF, or equivalent probes) covering logo placement, missing-logo fallback, and overlap.
+
+## Verification
+
+- `[QA]` — product-defined tests plus review; family registry lists **QA** until a promoted **[GATE]** verifier is registered.

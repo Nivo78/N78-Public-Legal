@@ -17,3 +17,13 @@ Validate before claiming PASS:
   pwsh -NoProfile -File tools/verify/validate-n78-completion-evidence.ps1 -EvidenceJsonPath <path>
 
 Forbidden: PASS without validatedBy from validate-n78-completion-evidence.ps1 or release orchestrator exit 0.
+
+---
+APPENDIX — Routine Cursor agent development (family-wide; 2026-11)
+===================================================================
+For **ordinary development** tasks closed in Cursor chat (not **release** / **certification** claims):
+
+- Agents follow `.cursor/rules/family-n78-exception-only-dev-qa.mdc` (also under `%USERPROFILE%\.cursor\plugins\local\n78-global-rules\rules\`).
+- **Execution:** Still run applicable N78-TEST-001 layers and inspect results; do not claim PASS if verification did not run or failed.
+- **Chat / operator handoff:** Use the short **COMPLETED** / **EXCEPTIONS** format in that rule — not the numbered handoff blocks above.
+- **Routine:** Persistent Completion Evidence JSON under `docs/evidence/agent-runs/` and `validate-n78-completion-evidence.ps1` are **not** required solely to close a routine agent turn; **release** and **certification** use the product QA orchestrator and this protocol as applicable.

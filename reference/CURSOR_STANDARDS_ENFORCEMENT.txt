@@ -7,9 +7,11 @@ not optional "best effort" for agents.
 Standards home (canonical): Desktop/Nivo78/N78Ops
   (N78APA may retain mirrors/wrappers only — do not treat APA as source of truth.)
 
-Cursor layout (1.31):
+Cursor layout (1.31+):
   - nivo78-core.mdc — alwaysApply router
   - 01–19 focused projections — alwaysApply false + description + globs
+    (Accessibility/I18N/Performance merged into 13-accessibility-i18n-performance.mdc; former 05-*.mdc retired)
+  - Family workflow rules — alwaysApply true (e.g. family-n78-exception-only-dev-qa.mdc)
   - nivo78-app-standards.mdc — DEPRECATED stub (alwaysApply false)
 
 Standards are enforced in THREE layers. All three matter:
@@ -29,10 +31,14 @@ A. Global plugin (all projects on this machine)
    AlwaysApply:
      - nivo78-core.mdc
      - n78-test-001-orchestration-runner.mdc
+     - family-n78-qa-001.mdc
+     - family-n78-exception-only-dev-qa.mdc
+     - n78-change-class-router.mdc
      - anticipate-before-implementing.mdc
      - fix-propagation-audit.mdc
      - desktop-launcher-bats.mdc
      - agent-use-user-selected-model.mdc
+     - closing-comments.mdc
 
    Also synced (intelligent / globs):
      - 01-… through 19-….mdc focused projections
@@ -45,7 +51,7 @@ A. Global plugin (all projects on this machine)
 
 B. Per-repo rules (when a product repo is open)
 
-   N78Ops: nivo78-core + 01–19 (+ Ops-specific rules)
+   N78Ops: nivo78-core + family QA/OCR/Test-001 rules + 01–19 (+ Ops-specific rules)
    Other products: install script copies the family Cursor set into each
    Desktop/Nivo78/* repo that has .git
 
@@ -106,7 +112,7 @@ MACHINE CHECKLIST
 
 [ ] Run install-n78-cursor-standards.ps1 from N78Ops
 [ ] Customize → Rules shows nivo78-core Always Applied
-[ ] Focused 01–19 present with alwaysApply false and globs
+[ ] Focused projections (01–19 set; A11y/I18N/perf in 13-*.mdc) present with alwaysApply false and globs
 [ ] nivo78-app-standards.mdc is deprecated stub (not alwaysApply true)
 [ ] reference/NIVO78_APP_STANDARD.txt present under N78Ops (v1.31+)
 [ ] reference/STANDARDS_HOME.txt describes the home

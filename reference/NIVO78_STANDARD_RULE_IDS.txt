@@ -1,4 +1,4 @@
-NIVO78 STANDARD RULE ID REGISTRY — 1.47
+NIVO78 STANDARD RULE ID REGISTRY — 1.49
 
 Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 
@@ -89,8 +89,8 @@ Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 084 | APP-TEST-REGRESSION | GATE | 11-testing-quality.mdc
 085 | APP-TEST-UI-CRITICAL | GATE | 11-testing-quality.mdc
 086 | APP-TEST-UNIT | GATE | 11-testing-quality.mdc
-087 | APP-UI-A11Y-FLOOR | QA | 05-accessibility-i18n.mdc
-088 | APP-UI-EXPLAIN-JARGON | QA | 05-accessibility-i18n.mdc
+087 | APP-UI-A11Y-FLOOR | QA | 13-accessibility-i18n-performance.mdc
+088 | APP-UI-EXPLAIN-JARGON | QA | 13-accessibility-i18n-performance.mdc
 089 | APP-UPGRADE-BACKUP | GATE | 14-backup-upgrade-lifecycle.mdc
 090 | APP-UPGRADE-DOWNGRADE | QA | 14-backup-upgrade-lifecycle.mdc
 091 | APP-UPGRADE-INTERRUPTION | GATE | 14-backup-upgrade-lifecycle.mdc
@@ -202,6 +202,8 @@ Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 197 | APP-TEST-OCR-INSTALLED-PILOT | GATE | family-n78-ocr-first-ui-targeting.mdc
 198 | FAMILY-OCR-TARGETING-EXCEPTIONS | STATIC | family-n78-ocr-first-ui-targeting.mdc
 200 | FAMILY-N78-MOBILE-NATIVE-UI-AUTOMATION | GATE | family-n78-mobile-native-ui-automation.mdc
+201 | N78-COLOR-UI-001 | STATIC | n78-color-ui-001-hex-with-swatch.mdc
+202 | N78-DOC-LAYOUT-001 | QA | n78-doc-layout-001.mdc
 
 CLASS DEFINITIONS
 - STATIC = source/configuration requirement suitable for automated/static enforcement.

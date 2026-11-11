@@ -55,3 +55,8 @@ Blockers: [if not PASS]
 ```
 
 **Mandatory principle:** No test evidence, no PASS. No required layer, no PASS. No verified execution, no PASS.
+
+---
+APPENDIX — Cursor agent chat (routine development, family-wide)
+===============================================================
+For routine agent work, the full "Required compliance output" template above is not pasted into chat on every all-green completion. See `.cursor/rules/family-n78-exception-only-dev-qa.mdc`. Executing applicable layers and inspecting pass/fail remains mandatory; only chat narration and routine agent-only evidence **file** administration are reduced. **Release** orchestrators and governed gates keep their required artifacts.

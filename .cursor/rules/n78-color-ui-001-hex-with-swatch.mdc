@@ -1,0 +1,27 @@
+---
+description: N78-COLOR-UI-001 — hex color display must include a visible swatch (N78-Color)
+globs:
+  - "shared/src/commonMain/kotlin/com/nivo78/color/**/*.kt"
+  - "reference/N78_COLOR_UI_001_HEX_WITH_SWATCH_STANDARD.txt"
+---
+
+**Rank:** N78-Color product mandatory UI rule (**N78-COLOR-UI-001**).
+
+# N78-COLOR-UI-001 — Hexadecimal Color Must Include a Color Sample
+
+**Canonical text:** `reference/N78_COLOR_UI_001_HEX_WITH_SWATCH_STANDARD.txt`  
+**Registry:** `reference/NIVO78_STANDARD_RULE_IDS.txt` — **N78-COLOR-UI-001**
+
+## MUST
+
+- Never show a hex color code to the operator without a **visible swatch** beside or immediately adjacent.
+- Prefer `com.nivo78.color.ui.HexWithSwatchRow`, `HexSwatch`, `HarmonyHexListRow`, `PaletteHexListRow`, or workspace summary blocks (`DoctorReportSummaryBlock`, `ImproverRunSummaryBlock`).
+- When building string summaries for persistence, **do not** embed raw `#RRGGBB` tokens if that string is shown verbatim in UI; structure hex + swatch in Compose instead.
+
+## MUST NOT
+
+- `Text(...)` lines that contain a 6-digit hex token **without** a swatch composable on the same line (enforced by `N78ColorUi001GuardrailTest`).
+
+## Verification
+
+- `tools/verify/verify-n78-color-ui-001.ps1` (runs the guardrail test class).

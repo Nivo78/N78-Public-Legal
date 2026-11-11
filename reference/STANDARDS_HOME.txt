@@ -15,10 +15,15 @@ Document classes (Phase 2B — complementary authority):
     Normative APP-* text: Desktop/Nivo78/N78-Ops/reference/NIVO78_APP_STANDARD.txt
     Same mirror path on products — never edit product copy as source
 
+  Class D — N78-Color product-only extensions (authoritative in N78-Color repo):
+    N78-COLOR-UI-001 — reference/N78_COLOR_UI_001_HEX_WITH_SWATCH_STANDARD.txt
+    (family mirror scripts may omit; Color CI references this path directly)
+
 Canonical hub (Class A + C edit location):
 
   Desktop/Nivo78/N78-Ops/reference/NIVO78_APP_STANDARD.txt
   Desktop/Nivo78/N78-Ops/reference/NIVO78_STANDARD_RULE_IDS.txt
+  Desktop/Nivo78/N78-Ops/reference/NIVO78_BUSINESS_DOCUMENT_LAYOUT_STANDARD.txt
   Desktop/Nivo78/N78-Ops/reference/NIVO78_UNIFORM_UI_SURFACE_AND_VIEWPORT.md
   Desktop/Nivo78/N78-Ops/reference/NIVO78_NEW_PRODUCT_CHECKLIST.txt
   Desktop/Nivo78/N78-Ops/reference/CURSOR_STANDARDS_ENFORCEMENT.txt

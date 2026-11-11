@@ -19,6 +19,32 @@ globs: ["**/*.{kt,kts,swift,cs,java,xml,strings,stringsdict,json}"]
 
 ---
 
+ACCESSIBILITY FLOOR (APP-UI-A11Y-FLOOR) [QA]
+
+\================================================================================
+
+
+
+\- Minimum touch target of 44×44 dp on mobile phone and
+tablet.
+
+\- Text and interactive elements meet standard contrast
+ratios.
+
+\- Layout and type respond gracefully to system Dynamic
+Type / Large Text.
+
+\- High-resolution display awareness & universal UI scalability:
+Applications must be display resolution aware and work seamlessly on
+high-resolution (HiDPI / 4K / Retina) screens. Layouts and controls must scale
+fluidly across all display zoom percentages and DPI scaling configurations
+(100% to 300%+), reflowing and wrapping properly while maintaining full accessibility
+and usability without clipping, blurriness, or overlapping.
+
+
+
+\================================================================================
+
 ACCESSIBILITY EXPANSION (APP-A11Y-\*) — EVERY APP
 
 \================================================================================
@@ -161,6 +187,22 @@ later.
 
 
 
+COPY AND JARGON (APP-UI-EXPLAIN-JARGON) [QA]
+
+\================================================================================
+
+
+
+\- No “Registry Tweak” or Windows jargon in shared copy
+— Logic Update or Internal Settings.
+
+  No unexplained
+jargon on Help or primary form rows.
+
+
+
+
+
 \================================================================================
 
 PERFORMANCE (APP-PERF-\*) — EVERY APP
@@ -199,4 +241,4 @@ substantial data.
 
 ## Rule-ID coverage
 
-Primary attachment for: APP-A11Y-KEYBOARD, APP-A11Y-MOTION, APP-A11Y-NO-COLOR-ONLY, APP-A11Y-SEMANTICS, APP-A11Y-TEXT-SCALING, APP-A11Y-WCAG-FLOOR, APP-I18N-DATE-NUMBER, APP-I18N-NO-HARDCODED-UI, APP-I18N-RTL-READY, APP-I18N-TEXT-EXPANSION, APP-PERF-BUDGET, APP-PERF-LARGE-DATA, APP-PERF-NO-BLOCKING-UI.
+Primary attachment for: APP-UI-A11Y-FLOOR, APP-UI-EXPLAIN-JARGON, APP-A11Y-KEYBOARD, APP-A11Y-MOTION, APP-A11Y-NO-COLOR-ONLY, APP-A11Y-SEMANTICS, APP-A11Y-TEXT-SCALING, APP-A11Y-WCAG-FLOOR, APP-I18N-DATE-NUMBER, APP-I18N-NO-HARDCODED-UI, APP-I18N-RTL-READY, APP-I18N-TEXT-EXPANSION, APP-PERF-BUDGET, APP-PERF-LARGE-DATA, APP-PERF-NO-BLOCKING-UI.

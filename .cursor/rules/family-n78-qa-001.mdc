@@ -15,6 +15,10 @@ alwaysApply: true
 - **N78-Frame (active implementation):** Follow the product projection `.cursor/rules/frame-n78-qa-001.mdc` and Frame QA gate scripts on every Frame QA / release claim.
 - **Other family apps:** When the operator says to apply **N78-QA-001**, **family testing standard**, or **Testing standards.txt** to a product, implement or verify that product’s inventory (`.nivo78/inventory.json`), evidence directories, manifest validator, and QA orchestrator — same fail-closed rules. Report **FAMILY-WIDE NOT VERIFIED** until each in-scope app has executed evidence validation.
 
+## Cursor agents — routine development (exception-only chat)
+
+For **routine** Cursor agent work, `.cursor/rules/family-n78-exception-only-dev-qa.mdc` limits **chat narration** and **persistent agent-only evidence files**; it does **not** waive verification **execution**, inventory reconciliation when surfaces change, fail-closed **PASS** for executed work, or **release** evidence required by the product QA gate.
+
 ## Mutually exclusive statuses
 
 Use exactly one of: **PASS**, **FAIL**, **NOT VERIFIED**, **BLOCKED**, **NOT APPLICABLE**, **QUARANTINED**. Skipped or omitted tests are never PASS. Do not count **NOT VERIFIED** or **BLOCKED** in passed totals.

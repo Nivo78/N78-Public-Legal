@@ -18,7 +18,8 @@ alwaysApply: false
 - **Shared library:** `Common/N78-Family/tools/lib/N78WindowsUiOcr.ps1` — products use `{Product}/tools/lib/N78WindowsUiOcr.ps1` **shim only** (no forked copies).
 - **Engine:** `Common/N78-Family/tools/verify/invoke-windows-ocr.ps1` (N78OcrResult schema v1).
 - **BLOCKED** on missing/ambiguous targets — never silent coordinate guesses on desktop installed pilots.
-- **Post-action OCR verification** and **evidence** (PNG + JSON + report) required for desktop installed pilots where REQUIRED.
+- **Post-action OCR verification** and **evidence** (PNG + JSON + report) required for desktop installed pilots where REQUIRED (release / orchestrator / governed gates retain full artifacts).
+- **Routine Cursor agents:** use temporary captures while diagnosing; do not create success-only permanent archives solely to prove a chat turn — see `family-n78-exception-only-dev-qa.mdc`.
 - **Exceptions:** `Common/N78-Family/reference/NIVO78_OCR_TARGETING_EXCEPTIONS.json` only.
 - **Phase 4A mobile OCR adapter** (N78-Ops androidTest): **optional diagnostic only** — never require for mobile release gates.
 

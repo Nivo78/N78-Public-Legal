@@ -1,0 +1,82 @@
+N78-DOC-LAYOUT-001 — Business Document Identity and Layout
+===========================================================
+
+Standard ID: N78-DOC-LAYOUT-001
+Registry rule ID: N78-DOC-LAYOUT-001
+Product scope: All Nivo78 applications that generate quotes, estimates,
+  invoices, receipts, and other customer-facing business documents.
+
+Authority
+---------
+This file is the normative source for N78-DOC-LAYOUT-001. Cursor projection:
+`.cursor/rules/n78-doc-layout-001.mdc`. Do not restate conflicting layout rules
+elsewhere; cross-reference this file from the NIVO78 Product Standard.
+
+Purpose
+-------
+Every Nivo78-generated business document should look like it belongs to the same
+professional software family, regardless of which Nivo78 application created it.
+
+1. Standard header layout
+-------------------------
+The default document header MUST follow this arrangement:
+
+- **Top-left:** Business logo.
+- **Top-right:** Business name, address, contact information, and other
+  applicable business details.
+- **Below the header, left:** Customer or recipient information.
+- **Below the header, right:** Document identification and details, such as
+  document number, date, expiration date, or payment status.
+
+2. Logo placement
+-----------------
+- Top-left is the default logo position.
+- Maintain appropriate proportions and prevent distortion.
+- Provide sufficient space around the logo.
+- The logo must not overpower the document information.
+- Centered placement is permitted only when an intentionally different,
+  professionally designed document template calls for it.
+
+3. Consistency
+--------------
+- Quotes, invoices, and receipts MUST share a recognizable family design
+  language.
+- Typography, spacing, alignment, headings, and visual hierarchy should remain
+  consistent.
+- Individual document types may adapt their content and layout to their purpose.
+- Do not force identical layouts where the document's function requires a
+  different arrangement.
+
+4. Professional presentation
+------------------------------
+- Prioritize readability and clear information hierarchy.
+- Use whitespace deliberately.
+- Avoid unnecessary decorative elements.
+- Ensure business and customer information are easy to locate.
+- Ensure documents remain professional when printed, exported to PDF, or
+  viewed digitally.
+
+5. Testability and verification
+-------------------------------
+- Include automated document-rendering tests for products that ship these
+  documents (layout probes, snapshot/golden-image tests, or equivalent).
+- Verify logo placement, alignment, sizing, and missing-logo behavior.
+- Verify that business and customer information do not overlap.
+- Verify layouts at supported page sizes and scaling conditions.
+- Test both on-screen preview and printed/PDF output where applicable.
+
+Enforcement class
+-------------------
+**[QA]** — Human review and product-defined automated layout tests are expected;
+promotion to **[GATE]** requires a registered product verifier and rule-ID
+registry update.
+
+Governing principle
+-------------------
+**Every Nivo78-generated business document should look like it belongs to the
+same professional software family, regardless of which Nivo78 application
+created it.**
+
+Revision
+--------
+2026-11-06 — Initial publication (N78-DOC-LAYOUT-001).

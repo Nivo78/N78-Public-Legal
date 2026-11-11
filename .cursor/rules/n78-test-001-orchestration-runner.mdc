@@ -41,11 +41,18 @@ Inspect exit codes and JUnit (or equivalent) XML. Fix failures; do not suppress.
 
 Each product MUST document a release orchestrator (`run-*-qa-suite.ps1`, `*ReleaseGate.bat`, or equivalent) that maps the three layers when the product ships user-facing behavior.
 
-## Required compliance output
+## Cursor agents — exception-only chat (routine development)
 
-Also follow `reference/NIVO78_AGENT_COMPLETION_PROTOCOL.txt` and validate JSON with `tools/verify/validate-n78-completion-evidence.ps1` before claiming automated PASS.
+Routine Cursor agent task closure follows `.cursor/rules/family-n78-exception-only-dev-qa.mdc`:
 
-When behavior or tests changed, end the turn with:
+- **Still required:** Run every applicable N78-TEST-001 layer before claiming work is done; inspect exit codes and JUnit (or equivalent) XML; no PASS if a required layer was not executed or failed.
+- **Not required for ordinary green runs in chat:** The full compliance template below, persistent Completion Evidence JSON under `docs/evidence/agent-runs/`, or `tools/verify/validate-n78-completion-evidence.ps1` when used **only** to satisfy a Cursor chat handoff. **Release and certification** claims use the protocol and orchestrator in the next section.
+
+## Required compliance output (release / certification and explicit maintainer handoff)
+
+When claiming **release**, **certification**, or another governed gate that requires it, also follow `reference/NIVO78_AGENT_COMPLETION_PROTOCOL.txt` and validate JSON with `tools/verify/validate-n78-completion-evidence.ps1` before claiming automated PASS for that gate.
+
+When that handoff applies, include:
 
 ```text
 N78-TEST-001 compliance

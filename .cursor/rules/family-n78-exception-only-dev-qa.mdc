@@ -1,0 +1,53 @@
+---
+description: Family-wide exception-only Cursor agent dev/QA chat reporting; full execution; release gates unchanged
+globs: "*"
+alwaysApply: true
+---
+
+**Rank:** Family workflow. Family STATIC, GATE, and QA (`nivo78-core.mdc`, `reference/NIVO78_STANDARD_RULE_IDS.txt`) still bind — this file **does not** waive executing tests, OCR-first targeting, fail-closed truth, or **release / certification** evidence requirements.
+
+# Family exception-only development and QA (Cursor agents)
+
+**Scope:** Every Nivo78 application repository.
+
+**Distinction:** **Routine Cursor agent development** (this file) vs **formal release QA gates** (orchestrators, product N78-QA-001 verifiers, certification). Release processes keep whatever evidence, manifests, and compliance records they already require.
+
+## Governing principle
+
+- The agent runs the full cycle: inspect, implement, build, run applicable automated tests, run applicable UI and on-device verification, use OCR-first targeting with word bounding boxes on native-resolution screenshots for desktop installed pilots where required, post-action OCR verification where required, diagnose, fix, rerun until green or a genuine blocker.
+- **Operator-facing chat is exception-only:** report unresolved defects, unfixable test failures, build failures, requirement mismatches, incomplete verification, environment or tooling blockers, and decisions that need human judgment. Do **not** narrate successful steps line-by-line, paste full compliance matrices for all-green work, or produce **routine** persistent evidence packages solely for chat handoff.
+- **No routine agent evidence administration:** Do not create persistent Completion Evidence JSON under `docs/evidence/agent-runs/` for ordinary task closure in chat; do not run `validate-n78-completion-evidence.ps1` solely to satisfy a Cursor turn when the product defines no such requirement for **development** work; do not ask the operator to review or approve routine passing verification. Use logs, JUnit XML, and temporary screenshots **while diagnosing**; do not archive success-only screenshots or evidence folders **only** to prove an agent chat completed.
+
+## Final reporting format (chat)
+
+When work **fully succeeds** (all required verification executed and passing for the change scope):
+
+```text
+COMPLETED
+- What changed: [one or two lines]
+- Important detail: [optional — only if non-obvious]
+```
+
+When something **remains wrong or unverified**:
+
+```text
+EXCEPTIONS
+- Issue:
+- Impact:
+- Investigation:
+- Status:
+- Recommended next action:
+```
+
+If verification could not be completed, state that explicitly — never claim completion.
+
+## What stays mandatory (unchanged quality bar)
+
+- Execute every **applicable** **N78-TEST-001** layer for behavioral changes; inspect exit codes and failures; fix root causes; never suppress tests or weaken assertions to green a gate.
+- **No PASS** without **executed** verification matching the claim (fail-closed). Omitting chat narration does **not** replace execution.
+- **OCR-first** desktop installed UI targeting and **BLOCKED** on ambiguous targets per `family-n78-ocr-first-ui-targeting.mdc` (no coordinate guessing).
+- **Release / certification:** When claiming **release** or **certification**, follow `reference/NIVO78_AGENT_COMPLETION_PROTOCOL.txt`, the product QA orchestrator, and N78-QA-001 gate verifiers — those paths retain required evidence and validators.
+
+## Conflict resolution
+
+If another Cursor rule demands a long **N78-TEST-001 compliance** footer, Completion Evidence JSON, or similar for **every** routine agent turn, **this file wins** for **chat reporting and routine agent-only file administration** only — not for whether tests must run or pass, and not for governed release evidence.

@@ -68,9 +68,15 @@ Cursor rules are AI guidance, not a security boundary. Mandatory `[GATE]` requir
 
 
 
-Version: 1.45
+Version: 1.46
 
 Changelog:
+
+  1.46
+(2026-11-06) — Business document identity and layout (N78-DOC-LAYOUT-001 [QA]):
+default header zones (logo, business block, customer, document meta); logo placement;
+family consistency; professional presentation; automated layout verification where
+documents ship. Canonical: reference/NIVO78_BUSINESS_DOCUMENT_LAYOUT_STANDARD.txt.
 
   1.45
 (2026-10-22) — Website trust and truthfulness (FAMILY-WEBSITE-TRUST-TRUTHFULNESS,
@@ -1970,6 +1976,13 @@ project or context, date or version) — no generic “export.txt.”
 \- Export actions are explicit buttons with plain
 labels: “Export PDF,” “Copy to clipboard,” “Save encrypted backup” — not
 ambiguous “Share.”
+
+\- Customer-facing business documents (quotes, estimates, invoices, receipts,
+and equivalent) MUST follow **N78-DOC-LAYOUT-001** [QA]: default header layout
+(logo top-left; business identity top-right; customer/recipient below header left;
+document identification and status below header right); consistent family design;
+professional presentation; automated rendering tests where the product ships these
+artifacts. Full text: reference/NIVO78_BUSINESS_DOCUMENT_LAYOUT_STANDARD.txt.
 
 \- Success feedback: short confirmation line or toast;
 failure: plain reason + what to fix — same tone as validation errors.
@@ -5679,8 +5692,8 @@ FAMILY-N78-OCR-FIRST-UI-TARGETING | [GATE] | family-n78-ocr-first-ui-targeting.m
 APP-TEST-OCR-ENGINE-SELFTEST | [STATIC] | family-n78-ocr-first-ui-targeting.mdc
 APP-TEST-OCR-INSTALLED-PILOT | [GATE] | family-n78-ocr-first-ui-targeting.mdc
 FAMILY-OCR-TARGETING-EXCEPTIONS | [STATIC] | family-n78-ocr-first-ui-targeting.mdc
-APP-UI-A11Y-FLOOR | [QA] | 05-accessibility-i18n.mdc
-APP-UI-EXPLAIN-JARGON | [QA] | 05-accessibility-i18n.mdc
+APP-UI-A11Y-FLOOR | [QA] | 13-accessibility-i18n-performance.mdc
+APP-UI-EXPLAIN-JARGON | [QA] | 13-accessibility-i18n-performance.mdc
 APP-UPGRADE-BACKUP | [GATE] | 14-backup-upgrade-lifecycle.mdc
 APP-UPGRADE-DOWNGRADE | [QA] | 14-backup-upgrade-lifecycle.mdc
 APP-UPGRADE-INTERRUPTION | [GATE] | 14-backup-upgrade-lifecycle.mdc

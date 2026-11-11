@@ -34,6 +34,13 @@ project or context, date or version) — no generic “export.txt.”
 labels: “Export PDF,” “Copy to clipboard,” “Save encrypted backup” — not
 ambiguous “Share.”
 
+\- Customer-facing business documents (quotes, estimates, invoices, receipts,
+and equivalent) MUST follow **N78-DOC-LAYOUT-001** [QA]: default header layout
+(logo top-left; business identity top-right; customer/recipient below header left;
+document identification and status below header right); consistent family design;
+professional presentation; automated rendering tests where the product ships these
+artifacts. Full text: reference/NIVO78_BUSINESS_DOCUMENT_LAYOUT_STANDARD.txt.
+
 \- Success feedback: short confirmation line or toast;
 failure: plain reason + what to fix — same tone as validation errors.
 
