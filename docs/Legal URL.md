@@ -1,6 +1,6 @@
 # Nivo78 public legal URLs (N78-Public-Legal)
 
-Generated: November 11, 2026
+Generated: November 13, 2026
 
 Canonical GitHub Pages base: `https://nivo78.github.io/N78-Public-Legal/`
 

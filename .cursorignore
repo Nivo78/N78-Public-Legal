@@ -1,0 +1,12 @@
+# Build outputs and artifacts
+build/
+dist/
+bin/
+out/
+.gradle/
+target/
+
+# Dependencies and logs
+node_modules/
+*.log
+.DS_Store
