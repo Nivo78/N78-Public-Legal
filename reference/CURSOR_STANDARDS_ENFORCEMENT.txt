@@ -38,6 +38,8 @@ A. Global plugin (all projects on this machine)
      - fix-propagation-audit.mdc
      - desktop-launcher-bats.mdc
      - agent-use-user-selected-model.mdc
+     - family-n78-cursor-cost-efficiency.mdc
+     - family-n78-limit-on-device-live-automation.mdc
      - closing-comments.mdc
 
    Also synced (intelligent / globs):

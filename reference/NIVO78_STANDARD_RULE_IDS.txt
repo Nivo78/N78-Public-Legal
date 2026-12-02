@@ -1,4 +1,4 @@
-NIVO78 STANDARD RULE ID REGISTRY — 1.49
+NIVO78 STANDARD RULE ID REGISTRY — 1.50
 
 Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 
@@ -204,6 +204,7 @@ Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 200 | FAMILY-N78-MOBILE-NATIVE-UI-AUTOMATION | GATE | family-n78-mobile-native-ui-automation.mdc
 201 | N78-COLOR-UI-001 | STATIC | n78-color-ui-001-hex-with-swatch.mdc
 202 | N78-DOC-LAYOUT-001 | QA | n78-doc-layout-001.mdc
+203 | N78-ON-DEVICE-LIVE-AUTOMATION-LIMIT | QA | family-n78-limit-on-device-live-automation.mdc
 
 CLASS DEFINITIONS
 - STATIC = source/configuration requirement suitable for automated/static enforcement.

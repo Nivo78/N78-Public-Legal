@@ -1,0 +1,51 @@
+---
+description: Limit on-device UI and live-OCR test creation and rerun loops in Nivo78 repos; prefer fast unit/desktop verification.
+alwaysApply: true
+---
+
+**Rank:** Family workflow (**N78-ON-DEVICE-LIVE-AUTOMATION-LIMIT**, operator directive). Complements `family-n78-cursor-cost-efficiency.mdc`. **Routine agent work:** this rule controls whether agents add or loop live on-device/OCR automation. **Governed release** verifiers still exist on disk — run only under §6. **Rank vs** `family-n78-ocr-first-ui-targeting.mdc` / `family-n78-mobile-native-ui-automation.mdc`: those define product GATE/STATIC requirements; this rule **withholds agent expansion and retry marathons** unless the operator overrides.
+
+# N78-ON-DEVICE-LIVE-AUTOMATION-LIMIT
+
+**STATUS:** ACTIVE (Nivo78 product repo work only)
+
+**Canonical:** `reference/NIVO78_ON_DEVICE_LIVE_AUTOMATION_LIMIT.txt`
+
+## 1. SCOPE & APPLICABILITY
+
+- Applies **ONLY** when actively working **inside a Nivo78 repository** on code, test, build, or verification changes.
+- **NOT APPLICABLE (N/A)** for:
+  - a) Pure question/discussion turns that do **not** modify or run repo code/tests.
+  - b) Non-Nivo78 repositories or unrelated workspaces.
+  - c) **N78-Website** routine web/content/build tasks unless a mobile/device verification task is **explicitly** requested.
+
+## 2. FREEZE NEW LIVE AUTOMATION
+
+- Do **NOT** create new on-device UI tests, live-OCR test harnesses, Stage-4 live-OCR pilots, or visibleUi/device automation runners during routine feature or bug-fix work.
+- Do **NOT** expand existing live-OCR or on-device UI test suites to chase flaky or iterative fixes.
+
+## 3. ONE-DIAGNOSTIC-RUN CAP
+
+- At most **ONE (1)** on-device or live-OCR diagnostic test run is permitted **per distinct issue**.
+- Retry loops ("let's run it again to see if that fixed it") are **prohibited** without **explicit user approval**.
+
+## 4. MANDATORY STOP BEHAVIOR AFTER 1 RUN
+
+- If that single diagnostic run fails, times out, or produces ambiguous results, **STOP** running live on-device/OCR commands immediately.
+- Record the exact failure/exception output and root-cause hypothesis in the response (use **EXCEPTIONS** format when work is incomplete).
+- Shift to cheaper verification: JVM unit tests, `desktopTest`, pure logic/guardrail tests, static inspection, or a concise manual check for the operator.
+
+## 5. PREFER CHEAPER PROOF & SPEAK UP
+
+- Default to fast, non-device proof (`desktopTest`, JVM unit tests, deterministic logic checks) **before** touching device/OCR automation.
+- If a requested plan or task would introduce, extend, or repeatedly run on-device/OCR automation, **stop before executing** and propose the cheaper alternative first.
+
+## 6. EXPLICIT RELEASE / OVERRIDE EXCEPTION
+
+- Existing release/verification commands (such as release gates, `playVerify`, or connected device checks) may run **ONLY** when the user explicitly requests them by intent or override phrase, e.g.:
+  - **override on-device limit**
+  - **run release gate**
+  - **run playVerify**
+  - **resume on-device automation**
+
+Session reminder: `cursor-session-cost-reminder.ps1` (sessionStart hook).

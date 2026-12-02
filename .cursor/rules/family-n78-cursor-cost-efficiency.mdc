@@ -1,0 +1,58 @@
+---
+description: >-
+  Family Cursor cost efficiency — default to smallest verify scope; expensive
+  deploy/smoke/subagents only when the operator asks or release scope requires it.
+alwaysApply: true
+---
+
+**Rank:** Family workflow (operator directive). Does **not** waive N78-TEST-001 execution, fail-closed QA, or release/certification evidence when those layers apply to the change.
+
+# Family Cursor cost efficiency
+
+**Binding:** Every **Nivo78 product repo** Agent chat and every **spawned subagent**. Question-only / review-only turns with no repo edits: follow the **light path** only — no deploy, no LIVE crawl, no subagents unless the operator asks.
+
+## Session opener (first substantive turn in a repo)
+
+Before the first edit or shell command:
+
+1. **Classify the turn:** `question-only` | `local-fix` | `verify-needed` | `ship` (deploy / updocs / release / full SEO / production smoke).
+2. **Say one line** when classification is not obvious: repo name + class + what you will **not** run unless asked (e.g. no full updocs, no LIVE crawl).
+3. If `.nivo78/last-production-deploy.iso` exists and is **under 6 hours** old, **do not** SFTP/deploy again unless the operator asked to deploy or files changed since that stamp need production.
+
+## Default — do not run without explicit operator request
+
+| Expensive action | Prefer instead |
+| ---------------- | -------------- |
+| `run-updocs.ps1` (full, with SFTP) | `-Quick` / `-SkipDeploy` for doc sync; or single-file verify |
+| `run-website-deploy.ps1` | Skip if recent deploy stamp; use targeted SFTP only when operator says deploy |
+| `-PostDeployProductionSmoke`, `verify-website-production-smoke.ps1` | Only for ship / SEO / deploy handoff |
+| `run-text-scenarios.ps1`, full family LIVE matrix | Release prep or operator says audit |
+| Gradle `playVerify`, full QA orchestrators, OCR Stage-4 | Release gates only (see `family-n78-limit-on-device-live-automation.mdc` — no expansion/loops in routine dev) |
+| New/rerun on-device + live OCR UI automation | Unit/desktopTest; one diagnostic run max — override phrase for ship |
+| Parallel **Task** subagents | One focused pass; **composer-2.5** only when spawning (see agent-use-user-selected-model) |
+| Re-read large `include/*` or full sitemap crawl | Grep + one consumer; smallest verify script |
+
+**Explicit operator triggers** (run the full pipeline): `deploy`, `updocs`, `ship`, `release`, `full site SEO`, `production smoke`, `certification`, `tidy up` / `cleanscript` when they mean that workflow.
+
+## When guidelines are not met (agent must speak up)
+
+If you are about to run something in the table above, or the operator’s ask fits a **smaller** path:
+
+- **Stop** and offer the cheaper option first (one sentence + command).
+- Example: *"Full updocs includes SFTP — say deploy if you want production; otherwise I’ll run `-SkipDeploy` verify + sitemap only."*
+
+Do **not** silently run full deploy/smoke on a typo fix or a single-file SEO tweak.
+
+## Still required (unchanged quality bar)
+
+- Run **applicable** N78-TEST-001 layers for **behavioral** changes; smallest command set that covers every affected layer.
+- **No PASS** without executed evidence for what you claim.
+- **Release / certification:** full orchestrators and evidence per `family-n78-exception-only-dev-qa.mdc` and product gates — cost rule does not trim those.
+
+## Low-risk automation (optional on this machine)
+
+- **Session hook:** `.cursor/hooks.json` → `sessionStart` → `cursor-session-cost-reminder.ps1` (repo or install from N78-Ops).
+- **Advisory:** `tools/verify/verify-cursor-cost-hygiene.ps1` — suggests only; never blocks.
+- **Deploy stamp:** successful SFTP deploy writes `.nivo78/last-production-deploy.iso` (Website / products that ship via deploy scripts).
+
+Canonical copy: `reference/NIVO78_CURSOR_COST_EFFICIENCY.txt`.

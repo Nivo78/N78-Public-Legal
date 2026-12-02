@@ -68,9 +68,15 @@ Cursor rules are AI guidance, not a security boundary. Mandatory `[GATE]` requir
 
 
 
-Version: 1.46
+Version: 1.47
 
 Changelog:
+
+  1.47
+(2026-11-12) — Family brand theme presets (approved): exactly six operator-selectable accents
+(Family default, Industrial, Mint, Hearth, Earth, Papaya); registry-backed ids; no ad-hoc
+marketing hex; persist preset id; Compose uses N78FamilyBrandTheme + N78ThemeEngine.
+Canonical: reference/NIVO78_FAMILY_BRAND_THEMES.txt; NIVO78_TOKEN_REGISTRY.json familyBrandThemes.
 
   1.46
 (2026-11-06) — Business document identity and layout (N78-DOC-LAYOUT-001 [QA]):
@@ -1467,6 +1473,14 @@ Shared navigation chrome
   - Full keyboard shortcuts (Ctrl+S, Ctrl+N, Ctrl+O, F1, Ctrl+Q / Cmd+Q, etc.) wired to menu commands via ProcessCmdKey / desktop key dispatcher.
   - Row and item editing via right-click context menus on grids and lists.
   - Desktop header: product logo (~80px target height), bold title, utility tagline; primary action bar buttons may use the Nivo78 top accent stripe (3px–4px #006EFF).
+
+Family brand accent presets (mandatory — NIVO78-FAMILY-BRAND-THEMES-2026)
+- When an app exposes operator-selectable brand accent or theme color, it MUST use only the six
+  registry presets: family-default, industrial, mint, hearth, earth, papaya (display names in
+  reference/NIVO78_FAMILY_BRAND_THEMES.txt). Default: family-default (#006EFF / #3D8FFF pair).
+- Ad-hoc accent hex pickers are forbidden unless a registered family override applies.
+- Persist preset id (or family-default flag); derive full token set via N78ThemeEngine on Compose/KMP.
+- WinForms / legacy surfaces stay on family-default gear blue until visual migration; no bespoke palettes.
 
 \- Mobile: a visible support row or drawer section with
 the same five links; never bury Privacy or Terms only on the website.
