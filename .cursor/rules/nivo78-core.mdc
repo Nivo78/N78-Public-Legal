@@ -6,7 +6,7 @@ alwaysApply: true
 # Nivo78 Core Enforcement
 
 The canonical Nivo78 standard and rule-ID registry are authoritative.
-Level 1 philosophy: `reference/NIVO78_NORTH_STAR.md` (formatted copy: Business/Docs/Nivo78 North Star.docx).
+Level 1 family governance & strategy: `reference/NIVO78_NORTH_STAR.md` (formatted copy: `Business/Docs/Nivo78 Family Governance.docx`). Reserve **North Star** in file and product titles for per-app or per-book guidance only—not this family document.
 Level 2 release taxonomy, claim registry, interoperability, and feedback target:
 `reference/NIVO78_RELEASE_TAXONOMY.txt`, `reference/NIVO78_PRICING_CLAIM_REGISTRY.json`,
 `reference/NIVO78_INTEROPERABILITY_STANDARD.txt`, `reference/NIVO78_FEEDBACK_RESPONSE_STANDARD.txt`.

@@ -2145,7 +2145,7 @@ separate “LLC · Tyler” line above it).
 FAMILY RELEASE TAXONOMY, CLAIMS, INTEROPERABILITY, SECURITY BASELINE, AND FEEDBACK TARGET
 ================================================================================
 
-Authority: Implements Nivo78 North Star sections 27.1–27.10 (reference/NIVO78_NORTH_STAR.md).
+Authority: Implements family governance & strategy sections 27.1–27.10 (reference/NIVO78_NORTH_STAR.md).
 Product-specific release models, prices, and format lists are out of scope here — each product
 declares those in product.identity.json and product specifications.
 
@@ -2219,8 +2219,10 @@ Website trust and truthfulness (FAMILY-WEBSITE-TRUST-TRUTHFULNESS) [STATIC],
 - WEB-TRUST-RELEASE-BLOCK: fail closed when register has CONTRADICTED or unresolved OWNER_DECISION_REQUIRED.
 
 North Star authority (FAMILY-NORTH-STAR-CANONICAL) [STATIC]
-- reference/NIVO78_NORTH_STAR.md is Level 1 authority; Business/Docs/Nivo78 North Star.docx is the
-  formatted operator copy — markdown source wins on conflict until docx is regenerated from source.
+- reference/NIVO78_NORTH_STAR.md is Level 1 family governance & strategy authority;
+  Business/Docs/Nivo78 Family Governance.docx is the formatted operator copy (not "North Star" — that
+  name is reserved for per-app or per-book guidance). Markdown source wins on conflict until docx is
+  regenerated from source.
 
 FEEDBACK, BUG REPORT, SUPPORT, AND CONTACT — ONE
 INTERFACE CONTRACT
