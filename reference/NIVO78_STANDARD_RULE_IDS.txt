@@ -205,7 +205,7 @@ Format: NUMBER | RULE ID | CLASS | PRIMARY CURSOR PROJECTION
 201 | N78-COLOR-UI-001 | STATIC | n78-color-ui-001-hex-with-swatch.mdc
 202 | N78-DOC-LAYOUT-001 | QA | n78-doc-layout-001.mdc
 203 | N78-ON-DEVICE-LIVE-AUTOMATION-LIMIT | QA | family-n78-limit-on-device-live-automation.mdc
-204 | APP-UI-COMPOSE-SCROLL-HEIGHT | STATIC | compose-scroll-height-constraints.mdc
+204 | APP-UI-COMPOSE-SCROLL-HEIGHT | GATE | compose-scroll-height-constraints.mdc
 205 | APP-OPS-PWSH-LAUNCH-FIRE-AND-FORGET | STATIC | powershell-launch-fire-and-forget.mdc
 
 CLASS DEFINITIONS
