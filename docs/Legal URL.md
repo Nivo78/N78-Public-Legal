@@ -1,6 +1,6 @@
 # Nivo78 public legal URLs (N78-Public-Legal)
 
-Generated: November 19, 2026
+Generated: December 5, 2026
 
 Canonical GitHub Pages base: `https://nivo78.github.io/N78-Public-Legal/`
 
@@ -44,6 +44,9 @@ Canonical GitHub Pages base: `https://nivo78.github.io/N78-Public-Legal/`
 - **N78-QRTest - Operator disclaimer** (`pages/N78-QRTest.operator.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-QRTest.operator.html
 - **N78-QRTest - Privacy** (`pages/N78-QRTest.privacy.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-QRTest.privacy.html
 - **N78-QRTest - Terms** (`pages/N78-QRTest.terms.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-QRTest.terms.html
+- **N78-Reader - Operator disclaimer** (`pages/N78-Reader.operator.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Reader.operator.html
+- **N78-Reader - Privacy** (`pages/N78-Reader.privacy.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Reader.privacy.html
+- **N78-Reader - Terms** (`pages/N78-Reader.terms.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Reader.terms.html
 - **N78-Standards - Operator disclaimer** (`pages/N78-Standards.operator.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Standards.operator.html
 - **N78-Standards - Privacy** (`pages/N78-Standards.privacy.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Standards.privacy.html
 - **N78-Standards - Terms** (`pages/N78-Standards.terms.html`) - https://nivo78.github.io/N78-Public-Legal/pages/N78-Standards.terms.html
